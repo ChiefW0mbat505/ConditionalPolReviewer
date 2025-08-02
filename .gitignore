@@ -1,0 +1,29 @@
+# PowerShell
+*.ps1xml
+*.log
+
+# Output files
+*.csv
+*.txt
+*.xlsx
+
+# Sensitive files
+*.credential
+*.token
+config.json
+settings.json
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+~*
+
+# PowerShell execution policy bypass files
+*.ps1.config
